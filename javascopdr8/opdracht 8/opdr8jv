@@ -1,6 +1,0 @@
-function calculate(getal1, getal2) {
-    let optelsom = getal1 + getal2;
-    console.log(optelsom);
-}
-
-calculate(20, 33);
