@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <title>Fake Cookiewall</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Welkom!</h1>
+  <button id="openKnop">Doorgaan</button>
+
+  <!-- Modal Box -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span id="sluitKnop" class="close">&times;</span>
+      <h2>Leeftijdscontrole</h2>
+      <p>Hoe oud ben je?</p>
+      <input type="number" id="leeftijd" min="0" placeholder="Leeftijd">
+      <button id="verifieerKnop">Verifieer</button>
+      <p id="fout" class="fout"></p>
+    </div>
+  </div>
+
+  <!-- Rode pagina, standaard verborgen -->
+  <div id="teJong" class="te-jong">helaas je bent te jong</div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rekenmachine</title>
+</head>
+<body>
+  <h1>Simpele rekenmachine</h1>
+
+  <label for="number1">Eerste getal:</label>
+  <input type="number" id="number1" step="any">
+
+  <label for="number2">Tweede getal:</label>
+  <input type="number" id="number2" step="any">
+
+  <div>
+    <button onclick="Multiply()">Vermenigvuldigen</button>
+    <button onclick="Divide()">Delen</button>
+    <button onclick="Sum()">Optellen</button>
+    <button onclick="Minus()">Aftrekken</button>
+  </div>
+
+  <h1 id="answer">Antwoord verschijnt hier</h1>
+
+  <script src="script.js"></script>
+</body>
+</html>
